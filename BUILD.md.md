@@ -6,9 +6,9 @@
 
 ## 项目是什么
 
-**Crystal** 是 1999 年 ActozSoft / Wemade Entertainment 出品的 MMORPG *The Legend of Mir 2*（传奇 2）的开源服务端 + 客户端引擎，由 LOMCN 社区维护，用纯 C# 编写。它是目前全世界大部分「传奇 2 私服」的技术底座。
+**Crystal** 是 1999 年 ActozSoft / Wemade Entertainment 出品的 MMORPG *The Legend of Mir 2*（传奇 2）的开源服务端 + 客户端引擎，由 LOMCN 社区维护，用纯 C# 编写。它是目前全世界大部分「Mir2」的技术底座。
 
-一句话概括：**要跑起来一个「传奇 2」私服，需要的所有代码都在这个仓库里** —— 玩家用的客户端、GM 用的服务端、编辑素材的工具、发补丁的工具，全套齐了。
+一句话概括：**要跑起来一个「Mir2」私服，需要的所有代码都在这个仓库里** —— 玩家用的客户端、GM 用的服务端、编辑素材的工具、发补丁的工具，全套齐了。
 
 - **技术栈**：.NET 8 SDK 风格 C# 项目，`net8.0-windows7.0`（除 `Shared` / `Server.Library` 是 `net8.0`）
 - **开发环境**：Visual Studio 2022 / Rider / `dotnet` CLI 均可
