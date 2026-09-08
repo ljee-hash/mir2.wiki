@@ -1,4 +1,5 @@
 Welcome to the mir2 wiki!
+https://docs.google.com/document/d/1ikeJVbNrdDLm_1qojdaQxA77WO9ahFdffqm14eH2_tU/edit?usp=sharing
 
 ## AutoPatcherAdmin — 老版本自动补丁发布器
 
